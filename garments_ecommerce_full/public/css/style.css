@@ -1,0 +1,5 @@
+/* Custom styles */
+.container { max-width: 1100px; }
+#cart-drawer.show { transform: translateX(0); }
+.product-card { transition: transform .18s ease, box-shadow .18s ease; }
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 10px 20px rgba(0,0,0,0.08); }

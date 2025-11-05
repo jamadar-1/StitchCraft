@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Classic White Shirt",
+    "price": 799,
+    "category": "Men",
+    "img": "/images/product1.svg",
+    "desc": "Crisp classic white shirt, breathable cotton."
+  },
+  {
+    "id": 2,
+    "title": "Denim Jacket",
+    "price": 2499,
+    "category": "Men",
+    "img": "/images/product2.svg",
+    "desc": "Stylish denim jacket for all seasons."
+  },
+  {
+    "id": 3,
+    "title": "Floral Summer Dress",
+    "price": 1299,
+    "category": "Women",
+    "img": "/images/product3.svg",
+    "desc": "Lightweight flowy summer dress."
+  },
+  {
+    "id": 4,
+    "title": "Black Trousers",
+    "price": 999,
+    "category": "Women",
+    "img": "/images/product4.svg",
+    "desc": "Slim-fit smart trousers."
+  },
+  {
+    "id": 5,
+    "title": "Casual Hoodie",
+    "price": 1499,
+    "category": "Unisex",
+    "img": "/images/product5.svg",
+    "desc": "Comfortable hoodie for everyday."
+  },
+  {
+    "id": 6,
+    "title": "Sneaker Shoes",
+    "price": 1999,
+    "category": "Unisex",
+    "img": "/images/product6.svg",
+    "desc": "Trendy sneakers with cushioned sole."
+  },
+  {
+    "id": 7,
+    "title": "white lenin pant",
+    "price": 1899,
+    "category": "men",
+    "img": "/images/product7.svg",
+    "desc": "Trendy lemin pant cushioned sole."
+  }
+]
